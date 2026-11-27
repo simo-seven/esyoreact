@@ -44,8 +44,9 @@
     "time": "20.30",
     "description": "Buon Natale in musica — Free entry",
     "program": "Concert by the ensemble “I Solisti di ESYO”",
+    "flyer": "/files/flyers/programmaMIB_ESEC.pdf",
     "special_guest": "",
-    "private": false,
+    "private": true,
     "id": 4
   }
 ]
