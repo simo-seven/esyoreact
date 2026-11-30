@@ -11,7 +11,7 @@ import SEO from "../common/SEO";
 import { Link } from "react-router-dom";
 
 const Auditions = ({ formatDate }) => {
-  const startDate = "2026-11-30";
+  const startDate = "2026-12-01";
   const deadline = "2027-03-01";
 
   const today = new Date();
