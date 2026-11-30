@@ -1,17 +1,12 @@
 [
     {
-        "file": "/files/[ESYO]_2026_Regulations.pdf",
+        "file": "/files/auditions/ESYO_Regulations_2027.pdf",
         "name": "General Regulations",
         "id": "1"
     },
     {
-        "file": "/files/[ESYO]_Fees_Benefits.pdf",
-        "name": "Fees & Benefits",
-        "id": "2"
-    },
-    {
-        "file": "/files/[ESYO]_Annual_Program_2026.pdf",
+        "file": "/files/auditions/ESYO_ANNUAL_PROGRAM_2027.pdf",
         "name": "Annual Program",
-        "id": "3"
+        "id": "2"
     }
 ]

@@ -11,7 +11,7 @@ import SEO from "../common/SEO";
 import { Link } from "react-router-dom";
 
 const Auditions = ({ formatDate }) => {
-  const startDate = "2026-12-01";
+  const startDate = "2026-11-30";
   const deadline = "2027-03-01";
 
   const today = new Date();
@@ -57,9 +57,9 @@ const Auditions = ({ formatDate }) => {
               </p>
               <p className="text-gray-300 text-base sm:text-lg leading-relaxed text-justify mb-4">
                 The next ESYO tour is scheduled for{" "}
-                <span className="beCareful">Summer 2027</span>, followed by the
+                <span className="beCareful">Summer 2027</span> (July 18<sup>th</sup> - August 8<sup>th</sup>), followed by the
                 Winter Tour taking place{" "}
-                <span className="beCareful">between 2027 and 2028</span>. The
+                <span className="beCareful">between 2027 and 2028</span> (December 26<sup>th</sup> - January 6<sup>th</sup>). The
                 music program will be published on the{" "}
                 <Link to="/concertours" className="beCareful">
                   Concert Tour

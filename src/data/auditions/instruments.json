@@ -1,22 +1,22 @@
 [
     {
         "type": "Violins",
-        "quantity": "18",
+        "quantity": "22",
         "id": 1
     },
     {
         "type": "Violas",
-        "quantity": "6",
+        "quantity": "8",
         "id": 2
     },
     {
         "type": "Cellos",
-        "quantity": "6",
+        "quantity": "8",
         "id": 3
     },
     {
         "type": "Doublebasses",
-        "quantity": "4",
+        "quantity": "5",
         "id": 4
     },
     {
@@ -30,38 +30,53 @@
         "id": 6
     },
     {
-        "type": "Clarinets",
-        "quantity": "2",
+        "type": "English Horn",
+        "quantity": "1",
         "id": 7
     },
     {
-        "type": "Bassoons",
+        "type": "Clarinets",
         "quantity": "2",
         "id": 8
     },
     {
+        "type": "Bassoons",
+        "quantity": "2",
+        "id": 9
+    },
+    {
         "type": "French Horns",
         "quantity": "4",
-        "id": 9
+        "id": 10
     },
     {
         "type": "Trumpets",
         "quantity": "3",
-        "id": 10
+        "id": 11
     },
     {
         "type": "Trombones",
         "quantity": "3",
-        "id": 11
+        "id": 12
     },
     {
         "type": "Tuba",
         "quantity": "1",
-        "id": 12
+        "id": 13
     },
     {
         "type": "Timpani & 3 Percussions",
+        "quantity": "4",
+        "id": 14
+    },
+    {
+        "type": "Harps",
+        "quantity": "2",
+        "id": 15
+    },
+    {
+        "type": "Celesta",
         "quantity": "1",
-        "id": 13
+        "id": 16
     }
 ]
