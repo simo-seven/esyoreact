@@ -16,7 +16,7 @@ const SECTIONS = [
   },
   {
     name: "Timpani, Percussions, Harps and Celesta",
-    total: "7 spots",
+    total: "8 spots",
     ids: [14, 15, 16],
   },
 ];
@@ -32,11 +32,11 @@ const Instruments = ({ instruments }) => {
             Orchestra Positions
           </h2>
           <p className="text-gray-300 text-sm sm:text-base mb-0">
-            The auditions for the ESYO Symphony Orchestra are open for <strong className="text-white">73 spots</strong> across 4 sections:
+            The auditions for the ESYO Symphony Orchestra are open for <strong className="text-white">75 spots</strong> across 4 sections:
           </p>
         </div>
         <span className="badge bg-[#f68642] text-black font-bold py-2 px-3 rounded-pill text-xs sm:text-sm">
-          73 spots
+          75 spots
         </span>
       </div>
 
