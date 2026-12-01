@@ -40,43 +40,53 @@
         "id": 8
     },
     {
+        "type": "Bass clarinet",
+        "quantity": "1",
+        "id": 9
+    },
+    {
         "type": "Bassoons",
         "quantity": "2",
-        "id": 9
+        "id": 10
     },
     {
         "type": "French Horns",
         "quantity": "4",
-        "id": 10
+        "id": 11
     },
     {
         "type": "Trumpets",
         "quantity": "3",
-        "id": 11
+        "id": 12
     },
     {
         "type": "Trombones",
         "quantity": "3",
-        "id": 12
+        "id": 13
     },
     {
         "type": "Tuba",
         "quantity": "1",
-        "id": 13
+        "id": 14
     },
     {
-        "type": "Timpani & 4 Percussions",
-        "quantity": "5",
-        "id": 14
+        "type": "Timpani",
+        "quantity": "1",
+        "id": 15
+    },
+    {
+        "type": "Percussions",
+        "quantity": "4",
+        "id": 16
     },
     {
         "type": "Harps",
         "quantity": "2",
-        "id": 15
+        "id": 17
     },
     {
         "type": "Celesta",
         "quantity": "1",
-        "id": 16
+        "id": 18
     }
 ]

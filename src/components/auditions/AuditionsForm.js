@@ -166,12 +166,14 @@ const AuditionsForm = ({ title = "Audition Form" }) => {
                     <option value="Oboe">Oboe</option>
                     <option value="EnglishHorn">English Horn</option>
                     <option value="Clarinet">Clarinet</option>
+                    <option value="BassClarinet">Bass Clarinet</option>
                     <option value="Bassoon">Bassoon</option>
                     <option value="FrenchHorn">French Horn</option>
                     <option value="Trumpet">Trumpet</option>
                     <option value="Trombone">Trombone</option>
                     <option value="Tuba">Tuba</option>
-                    <option value="TimpaniPercussions">Timpani & Percussions</option>
+                    <option value="Timpani">Timpani</option>
+                    <option value="Percussions">Percussions</option>
                     <option value="Harp">Harp</option>
                     <option value="Celesta">Celesta</option>
                   </select>
