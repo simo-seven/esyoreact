@@ -1,1 +1,20 @@
-[]
+[
+    {
+        "composer": "L. van Beethoven",
+        "title": "Ode to Joy (European Anthem)",
+        "soloists": "",
+        "id": 1
+    },
+    {
+        "composer": "O. Respighi",
+        "title": "Fontane di Roma",
+        "soloists": "",
+        "id": 2
+    },
+    {
+        "composer": "N. A. Rimskij-Korsakov",
+        "title": "Sheherazade",
+        "soloists": "",
+        "id": 3
+    }
+]

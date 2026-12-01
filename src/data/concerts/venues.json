@@ -48,5 +48,29 @@
     "special_guest": "",
     "private": true,
     "id": 4
+  },
+  {
+    "city": "Cormons, Italy",
+    "date": "11 December",
+    "dateISO": "2026-12-11",
+    "venue": "Teatro Comunale",
+    "time": "20.30",
+    "description": "Sotto le stelle del barocco — Free entry",
+    "program": "Concert by the ensemble “I Solisti di ESYO”",
+    "special_guest": "Adriana Gabrian, violin and Filippo Lombardi, trumpet",
+    "private": false,
+    "id": 5
+  },
+  {
+    "city": "Ajdovščina, Slovenia",
+    "date": "13 December",
+    "dateISO": "2026-12-13",
+    "venue": "Dvorana prve slovenske vlade",
+    "time": "17.00",
+    "description": "Barok v adventnem času — Free entry",
+    "program": "Concert by the ensemble “I Solisti di ESYO”",
+    "special_guest": "Adriana Gabrian, violin and Filippo Lombardi, trumpet",
+    "private": false,
+    "id": 6
   }
 ]
