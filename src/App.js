@@ -40,7 +40,7 @@ import dataGuestConductorBio from "./data/guestConductorBio.json";
 
 function App() {
   const introTitles = {
-    "/concertours": "Note d'Autunno",
+    "/concertours": "Winter Tour",
     "/donations": "Donations",
     "/news/:id": "News",
     "/partners": "Partners",

@@ -1,0 +1,76 @@
+[
+  {
+    "city": "Trieste, Italy",
+    "date": "22 September",
+    "dateISO": "2026-09-22",
+    "venue": "Teatro Miela, Piazza Duca degli Abruzzi 3",
+    "time": "20.30",
+    "description": "Voyage d’un musicien — Free entry",
+    "program": "Concert by the duo Bogdan Sydorenko and Yun-Yang Lee (clarinet and piano)",
+    "special_guest": "",
+    "private": false,
+    "id": 1
+  },
+  {
+    "city": "Trieste, Italy",
+    "date": "14 October",
+    "dateISO": "2026-10-14",
+    "venue": "Teatro Miela, Piazza Duca degli Abruzzi 3",
+    "time": "20.30",
+    "description": "Wood Still Says Nothing — Free entry",
+    "program": "Solo recital by percussionist Ivan Boaro",
+    "special_guest": "",
+    "private": false,
+    "id": 2
+  },
+  {
+    "city": "Trieste, Italy",
+    "date": "9 November",
+    "dateISO": "2026-11-09",
+    "venue": "Magazzino 26 (Sala Luttazzi)",
+    "time": "20.30",
+    "description": "Suoni dei Balcani — Free entry",
+    "program": "Concert by the symphony orchestra of the “Davorin Jenko” Music School of Belgrade",
+    "flyer": "/files/flyers/programma novembre_esecOK.pdf",
+    "special_guest": "",
+    "private": false,
+    "id": 3
+  },
+  {
+    "city": "Trieste, Italy",
+    "date": "10 December",
+    "dateISO": "2026-12-10",
+    "venue": "MIB Trieste School of Management, Largo Caduti di Nasiriya",
+    "time": "20.30",
+    "description": "Buon Natale in musica — Free entry",
+    "program": "Concert by the ensemble “I Solisti di ESYO”",
+    "flyer": "/files/flyers/programmaMIB_ESEC.pdf",
+    "special_guest": "",
+    "private": true,
+    "id": 4
+  },
+  {
+    "city": "Cormons, Italy",
+    "date": "11 December",
+    "dateISO": "2026-12-11",
+    "venue": "Teatro Comunale",
+    "time": "20.30",
+    "description": "Sotto le stelle del barocco — Free entry",
+    "program": "Concert by the ensemble “I Solisti di ESYO”",
+    "special_guest": "Adriana Gabrian, violin and Filippo Lombardi, trumpet",
+    "private": false,
+    "id": 5
+  },
+  {
+    "city": "Ajdovščina, Slovenia",
+    "date": "13 December",
+    "dateISO": "2026-12-13",
+    "venue": "Dvorana prve slovenske vlade",
+    "time": "17.00",
+    "description": "Barok v adventnem času — Free entry",
+    "program": "Concert by the ensemble “I Solisti di ESYO”",
+    "special_guest": "Adriana Gabrian, violin and Filippo Lombardi, trumpet",
+    "private": false,
+    "id": 6
+  }
+]

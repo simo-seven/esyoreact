@@ -37,9 +37,9 @@ const ConcertTours = () => {
   return (
     <>
       <SEO
-        title="Note d'Autunno - Concert Tours"
+        title=" - Concert Tours"
         description="Discover the European Spirit of Youth Orchestra's concert tour dates, venues, and programmes across Europe. Join us for unforgettable classical performances."
-        keywords="ESYO concert tours, Note d'Autunno, Trieste classical concerts, youth orchestra performances"
+        keywords="ESYO concert tours, , Trieste classical concerts, youth orchestra performances"
         canonical="https://esyo.eu/concertours"
         ogType="website"
         schema={eventSchemas.length > 0 ? eventSchemas[0] : null}
